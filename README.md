@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Zainab Shereen
+#  Hi, I'm Zainab Shereen
 
 ### 🚀 AI & Data Science Student | Machine Learning Enthusiast | Robotics Project Builder
 
